@@ -1,0 +1,23 @@
+# Automatically detect text files.
+# Normalize text files to LF in Git and use LF in working trees.
+* text=auto eol=lf
+
+# Windows command scripts are exceptions.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Known binary file formats.
+*.7z binary
+*.dll binary
+*.exe binary
+*.gif binary
+*.ico binary
+*.jar binary
+*.jpeg binary
+*.jpg binary
+*.olean binary
+*.ilean binary
+*.pdf binary
+*.png binary
+*.so binary
+*.zip binary
